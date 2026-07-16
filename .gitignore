@@ -1,0 +1,22 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Data files
+data/*.csv
+
+# dbt
+dbt/saas_dbt/target/
+dbt/saas_dbt/dbt_packages/
+dbt/saas_dbt/logs/
+
+# dbt credentials
+profiles.yml
+.dbt/
+
+# Snowflake credentials
+*.json
+snowflake_credentials.py
+logs/
